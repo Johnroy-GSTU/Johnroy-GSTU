@@ -1,4 +1,4 @@
-🎓 Civil Engineer| Transportation Researcher | Aspiring Research Engineer
+🎓 Civil Engineer | Transportation Researcher | Aspiring Research Engineer
 
 🔬 Research Interests
 - Intelligent Transportation Systems (ITS)
